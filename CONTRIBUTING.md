@@ -20,7 +20,6 @@ Use Conventional Commits prefixed with a leading emoji:
 * `✅ test: add or update test cases`
 * `🔧 chore: update dependencies or CI configuration`
 
-## Pull Requests
+## License Notice
 
-* Keep pull requests focused on a single feature, rule, or bug fix.
-* Provide clear before/after examples when modifying static analysis or detection logic.
+All contributions are licensed under the Apache License, Version 2.0.
