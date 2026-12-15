@@ -12,7 +12,5 @@ This repository contains organization-wide community health files, issue templat
 
 ## Maintainer
 
-* **Brayan Rincón** (`bracodev` / `BDEV`) — `hey.bracode@gmail.com`
-* Website: `https://bracodev.github.io`
-* GitHub: `https://github.com/bracodev`
-* Contact: `hey.bracode@gmail.com`
+* **Brayan Rincón** (`bracodev` / `BDEV`) — `dev@braco.dev`
+* Website: `https://braco.dev`
