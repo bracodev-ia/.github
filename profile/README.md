@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/bracodev-ia/.github/main/assets/isotipo.jpg" alt="BRACODEV IA Logo" width="110" />
   <h1>🤖 BRACODEV IA (<code>bdev-</code>)</h1>
   <p><strong>AI-Native Developer Tooling, OpenCode Skills, TypeScript Plugins & Automated Code Auditors</strong></p>
 
@@ -22,11 +23,13 @@ Our ecosystem focuses on eliminating repetitive engineering friction—catching 
 
 ### 🧩 Core Ecosystem (`bdev-*`)
 
-| Category                   | Focus                                                           | Examples                                                      |
-| :------------------------- | :-------------------------------------------------------------- | :------------------------------------------------------------ |
-| **Database & Performance** | Static analysis & query optimization                            | `bdev-sql-nplus1-sniffer`, `bdev-migration-rollback-verifier` |
-| **Reliability & CI/CD**    | Test stability & environment parity                             | `bdev-flaky-fix`, `bdev-env-drift-auditor`                    |
-| **Agent Skills & Plugins** | Reusable OpenCode rules, commands & `@opencode-ai/plugin` tools | `llm-agents-compacts`, `bdev-*` skills                        |
+| Repository                                                                                          | Type                 | Description                                                                                           |
+| :-------------------------------------------------------------------------------------------------- | :------------------- | :---------------------------------------------------------------------------------------------------- |
+| [bdev-sql-nplus1-sniffer](https://github.com/bracodev-ia/bdev-sql-nplus1-sniffer)                   | OpenCode Plugin (TS) | Analyzes application logic to detect and resolve SQL N+1 query bottlenecks.                           |
+| [bdev-env-drift-auditor](https://github.com/bracodev-ia/bdev-env-drift-auditor)                     | OpenCode Plugin (TS) | Detects discrepancies between environment variables used in source code and `.env.example` templates. |
+| [bdev-migration-rollback-verifier](https://github.com/bracodev-ia/bdev-migration-rollback-verifier) | OpenCode Plugin (TS) | Checks database migrations for valid rollback paths and flags destructive schema operations.          |
+| [bdev-flaky-fix](https://github.com/bracodev-ia/bdev-flaky-fix)                                     | AI Agent Skill       | Diagnoses non-deterministic test failures and proposes deterministic stabilization fixes.             |
+| [llm-agents-compacts](https://github.com/bracodev-ia/llm-agents-compacts)                           | Ollama / OpenCode    | Compact local LLM Modelfiles and helper configurations optimized for coding agents.                   |
 
 ---
 
@@ -44,5 +47,5 @@ Every repository under `bracodev-ia` adheres to strict quality and maintainabili
 ### 📬 Contact & Collaboration
 
 * **Web & Technical Blog:** [braco.dev](https://braco.dev)
-* **Developer Inquiries:** [dev@braco.dev](mailto:dev@braco.dev)
+* **Development & Security:** [dev@braco.dev](mailto:dev@braco.dev)
 * **Lead Architect:** Brayan Rincón ([@bracodev](https://github.com/bracodev))
