@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bracodev-ia/.github/main/assets/isotipo.jpg" alt="BRACODEV IA Logo" width="110" />
-  <h1>🤖 BRACODEV IA (<code>bdev-</code>)</h1>
+  <img src="https://raw.githubusercontent.com/bracodev-ia/.github/main/assets/isotipo.png" alt="BRACODEV IA Logo" width="110" />
+  <h1>🤖 BRACODEV IA (<code>bdev</code>)</h1>
   <p><strong>AI-Native Developer Tooling, OpenCode Skills, TypeScript Plugins & Automated Code Auditors</strong></p>
 
   <p>
