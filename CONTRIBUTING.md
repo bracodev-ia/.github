@@ -1,25 +1,21 @@
 # Contributing to BRACODEV IA
 
-Thank you for contributing to **BRACODEV IA** open-source tools and AI agent skills.
+Thank you for your interest in contributing to the `bracodev-ia` ecosystem!
 
-## Development Workflow
+## Development Standards
 
-1. Fork the target repository and create a descriptive branch from `main`.
-2. Use **pnpm** as the package manager (`pnpm install`).
-3. Keep TypeScript strict, use descriptive variable and function names, and avoid redundant inline comments.
-4. Run type checks and tests before pushing (`pnpm typecheck` and `pnpm test`).
+1. **Clean Code:** Write self-explanatory code with descriptive variable and function names.
+2. **Conventional Commits with Emojis:** Format all commit messages as `<emoji> <type>(<scope>): <description>`:
+   * ✨ `feat`: New feature or skill
+   * 🐛 `fix`: Bug fix
+   * 📚 `docs`: Documentation updates (`README.md` / `README.es.md`)
+   * ♻️ `refactor`: Code restructuring without behavior change
+   * 🧪 `test`: Adding or updating tests
+   * 🔧 `chore`: Tooling, dependencies, or CI updates
+3. **Bilingual Docs:** Keep `README.md` (English) and `README.es.md` (Spanish) aligned when modifying public behavior.
 
-## Commit Convention
+## Pull Request Process
 
-Use Conventional Commits prefixed with a leading emoji:
-
-* `✨ feat: add new detection rule or capability`
-* `🐛 fix: resolve false positive or runtime bug`
-* `♻️ refactor: improve internal code structure`
-* `📝 docs: update README or usage instructions`
-* `✅ test: add or update test cases`
-* `🔧 chore: update dependencies or CI configuration`
-
-## License Notice
-
-All contributions are licensed under the Apache License, Version 2.0.
+1. Fork the target repository and create a branch from `main` (`feat/short-name` or `fix/short-name`).
+2. Ensure all linters and tests pass locally.
+3. Open a Pull Request referencing any related issue and describing the changes per file, or reach out to [dev@braco.dev](mailto:dev@braco.dev) for architectural proposals.
