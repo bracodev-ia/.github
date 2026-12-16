@@ -2,19 +2,14 @@
 
 ## Supported Versions
 
-Only the latest released versions and the `main` branch of repositories under **BRACODEV IA** receive active security updates.
-
-| Version                 | Supported          |
-| :---------------------- | :----------------- |
-| Latest release / `main` | :white_check_mark: |
-| Older tags              | :x:                |
+Security updates are applied to the latest `main` branch and the most recent tagged release (`v0.x.x` / `v1.x.x`) across all `bracodev-ia` repositories.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, credential leak, or unsafe command execution pattern in any **BRACODEV IA** skill, plugin, or script:
+If you discover a security vulnerability in any `bracodev-ia` tool, plugin, or skill, please report it responsibly:
 
 1. **Do not** open a public GitHub issue.
-2. Send a detailed report to `security@braco.dev` with the subject `[SECURITY] <repository-name>`.
-3. Include steps to reproduce, affected files, and potential impact.
+2. Send an email to **[dev@braco.dev](mailto:dev@braco.dev)** with the subject `[SECURITY] <repository-name> - <short-description>`.
+3. Include steps to reproduce, affected versions, and potential impact.
 
-You will receive an acknowledgment within 48 hours and updates as a patch is prepared and released.
+You will receive an acknowledgment within **48 hours** and a remediation timeline once the issue is verified.
