@@ -1,32 +1,48 @@
-# BRACODEV IA
+<div align="center">
+  <h1>🤖 BRACODEV IA (<code>bdev-</code>)</h1>
+  <p><strong>AI-Native Developer Tooling, OpenCode Skills, TypeScript Plugins & Automated Code Auditors</strong></p>
 
-Open-source developer tools, AI agent skills, **OpenCode** plugins, and compact **Ollama** models designed for automated code auditing, DevOps workflows, and software quality assurance.
-
----
-
-## Public Repositories
-
-| Repository                                                                                          | Type              | Description                                                                                           |
-| :-------------------------------------------------------------------------------------------------- | :---------------- | :---------------------------------------------------------------------------------------------------- |
-| [bdev-sql-nplus1-sniffer](https://github.com/bracodev-ia/bdev-sql-nplus1-sniffer)                   | AI Agent Skill    | Analyzes application logic to detect and resolve SQL N+1 query bottlenecks.                           |
-| [bdev-env-drift-auditor](https://github.com/bracodev-ia/bdev-env-drift-auditor)                     | AI Agent Skill    | Detects discrepancies between environment variables used in source code and `.env.example` templates. |
-| [bdev-migration-rollback-verifier](https://github.com/bracodev-ia/bdev-migration-rollback-verifier) | AI Agent Skill    | Checks database migrations for valid rollback paths and flags destructive schema operations.          |
-| [llm-agents-compacts](https://github.com/bracodev-ia/llm-agents-compacts)                           | Ollama / OpenCode | Compact local LLM Modelfiles and helper configurations optimized for coding agents.                   |
+  <p>
+    <a href="https://braco.dev"><img src="https://img.shields.io/badge/Website-braco.dev-00E5FF?style=flat-square&logo=google-chrome&logoColor=black" alt="Website"></a>
+    <a href="https://github.com/bracodev"><img src="https://img.shields.io/badge/Maintainer-@bracodev-181717?style=flat-square&logo=github" alt="Maintainer"></a>
+    <a href="mailto:dev@braco.dev"><img src="https://img.shields.io/badge/Contact-dev%40braco.dev-0A66C2?style=flat-square&logo=gmail&logoColor=white" alt="Contact"></a>
+    <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-D22128?style=flat-square&logo=apache" alt="License"></a>
+  </p>
+</div>
 
 ---
 
-## Technical Focus
+### 🚀 About BRACODEV IA
 
-* **Agent Skills (`bdev-*`):** Modular TypeScript and Markdown extensions built for agentic workflows such as OpenCode.
-* **Auditing & DevOps:** Static analysis of database risks, environment drift, and query performance before deployment.
-* **Local Models:** Lightweight `Modelfile` definitions and automated installers for running fast coding assistants locally with Ollama.
+**BRACODEV IA** is the open-source AI engineering lab of **[BRACODEV (BDEV)](https://braco.dev)**. We build lightweight, deterministic, and high-precision tooling designed to integrate seamlessly into modern AI coding agents (such as **OpenCode**, **Ollama**, and multi-LLM workflows).
+
+Our ecosystem focuses on eliminating repetitive engineering friction—catching database bottlenecks, environment drift, flaky tests, and unsafe migrations before they reach production.
 
 ---
 
-## Author & Contact
+### 🧩 Core Ecosystem (`bdev-*`)
 
-Built and maintained by **Brayan Rincón** (`bracodev` / `BDEV`) — Systems Engineer, Software Architect, and DevOps Engineer.
+| Category                   | Focus                                                           | Examples                                                      |
+| :------------------------- | :-------------------------------------------------------------- | :------------------------------------------------------------ |
+| **Database & Performance** | Static analysis & query optimization                            | `bdev-sql-nplus1-sniffer`, `bdev-migration-rollback-verifier` |
+| **Reliability & CI/CD**    | Test stability & environment parity                             | `bdev-flaky-fix`, `bdev-env-drift-auditor`                    |
+| **Agent Skills & Plugins** | Reusable OpenCode rules, commands & `@opencode-ai/plugin` tools | `llm-agents-compacts`, `bdev-*` skills                        |
 
-* Website: `https://braco.dev`
-* GitHub: `https://github.com/bracodev`
-* Contact: `dev@braco.dev`
+---
+
+### 🛠️ Engineering Standards
+
+Every repository under `bracodev-ia` adheres to strict quality and maintainability conventions:
+
+* **Modular Architecture:** Clean separation of concerns following SOLID principles.
+* **Agent-Ready Design:** Structured Markdown skills, deterministic CLI outputs, and TypeScript plugins.
+* **Bilingual Documentation:** Synchronized `README.md` (English) and `README.es.md` (Spanish).
+* **Open Licensing:** Distributed under **Apache License 2.0** with explicit copyright attribution.
+
+---
+
+### 📬 Contact & Collaboration
+
+* **Web & Technical Blog:** [braco.dev](https://braco.dev)
+* **Developer Inquiries:** [dev@braco.dev](mailto:dev@braco.dev)
+* **Lead Architect:** Brayan Rincón ([@bracodev](https://github.com/bracodev))
