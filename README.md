@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bracodev-ia/.github/main/assets/isotipo.png" alt="BRACODEV IA Logo" width="96" />
+  <img src="https://raw.githubusercontent.com/bracodev-ia/.github/main/isotipo.png" alt="BRACODEV IA Logo" width="96" />
   <h1>🤖 BRACODEV IA — <code>.github</code></h1>
   <p><strong>Organization Profile & Default Community Health Files</strong></p>
 

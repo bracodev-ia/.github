@@ -1,14 +1,23 @@
 ## Summary
 
-<!-- Describe what this pull request changes and why. -->
+<!-- Describe what this PR changes and why. -->
 
-## Changes Per File
+## Type of Change
 
-* `path/to/file`: Description of change
+- [ ] Bug fix (`fix`)
+- [ ] New feature (`feat`)
+- [ ] Documentation (`docs`)
+- [ ] Refactor (`refactor`)
+- [ ] Maintenance / CI (`chore` / `ci`)
+
+## Related Issues
+
+<!-- Link related issues, e.g., Closes #12 -->
 
 ## Checklist
 
-* [ ] Code uses descriptive variable and function names without unnecessary comments.
-* [ ] Commits follow Conventional Commits with leading emojis (`<emoji> <type>(<scope>): <description>`).
-* [ ] `README.md` and `README.es.md` are updated and synchronized (if applicable).
-* [ ] Local tests and linters pass without errors.
+- [ ] Follows repository conventions and clean, modular structure.
+- [ ] Documentation and README links were updated if applicable.
+- [ ] Verified locally with no broken links or formatting errors.
+- [ ] Conventional commit messages were used.
+- [ ] No secrets, tokens, or private environment files are included.
